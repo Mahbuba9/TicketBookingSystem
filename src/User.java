@@ -1,0 +1,20 @@
+// Represents a user/customer who can book tickets
+public class User {
+    private int userId;
+    private String name;
+    private String email;
+
+    public User(int userId, String name, String email) {
+        this.userId = userId;
+        this.name = name;
+        this.email = email;
+    }
+
+    public int getUserId() { return userId; }
+    public String getName() { return name; }
+    public String getEmail() { return email; }
+
+    public void displayUserInfo() {
+        System.out.printf("User ID: %d | %s | %s%n", userId, name, email);
+    }
+}
